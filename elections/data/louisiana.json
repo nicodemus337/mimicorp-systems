@@ -4,7 +4,7 @@
   "state": "LA",
   "electionDate": "20261103",
   "electionName": "November 3, 2026 Louisiana Election",
-  "sourceUpdatedAt": "2026-12-01T05:00:48.233",
+  "sourceUpdatedAt": "2026-12-02T05:01:03.750",
   "certified": true,
   "sourceUrl": "https://voterportal.sos.la.gov/graphical",
   "races": [
@@ -20155,6 +20155,6 @@
       ]
     }
   ],
-  "fingerprint": "0b2ca06cc9540a70a0a6b83183f090f312cc208ec8bac8dc34c8cfe55dff33f5",
-  "retrievedAt": "2026-12-01T19:51:30.722Z"
+  "fingerprint": "e622ee013580efdf3d4d2eebfbd7fe734956e3464b24bfdbb751c258593fa2a9",
+  "retrievedAt": "2026-12-02T15:49:38.067Z"
 }
